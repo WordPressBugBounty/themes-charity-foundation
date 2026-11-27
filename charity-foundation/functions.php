@@ -71,16 +71,16 @@ function charity_foundation_setup() {
 	add_editor_style( array( 'assets/css/editor-style.css' ) );
 
 		if ( ! defined( 'NGO_CHARITY_DONATION_SUPPORT' ) ) {
-		define('NGO_CHARITY_DONATION_SUPPORT',__('https://wordpress.org/support/theme/charity-foundation','charity-foundation'));
+		define('NGO_CHARITY_DONATION_SUPPORT',__('https://WordPress.org/support/theme/charity-foundation','charity-foundation'));
 		}
 		if ( ! defined( 'NGO_CHARITY_DONATION_REVIEW' ) ) {
-		define('NGO_CHARITY_DONATION_REVIEW',__('https://wordpress.org/support/theme/charity-foundation/reviews/#new-post','charity-foundation'));
+		define('NGO_CHARITY_DONATION_REVIEW',__('https://WordPress.org/support/theme/charity-foundation/reviews/#new-post','charity-foundation'));
 		}
 		if ( ! defined( 'NGO_CHARITY_DONATION_LIVE_DEMO' ) ) {
 		define('NGO_CHARITY_DONATION_LIVE_DEMO',__('https://trial.ovationthemes.com/charity-foundation/','charity-foundation'));
 		}
 		if ( ! defined( 'NGO_CHARITY_DONATION_BUY_PRO' ) ) {
-		define('NGO_CHARITY_DONATION_BUY_PRO',__('https://www.ovationthemes.com/products/charity-donation-wordpress-theme','charity-foundation'));
+		define('NGO_CHARITY_DONATION_BUY_PRO',__('https://www.ovationthemes.com/products/charity-donation-WordPress-theme','charity-foundation'));
 		}
 		if ( ! defined( 'NGO_CHARITY_DONATION_PRO_DOC' ) ) {
 		define('NGO_CHARITY_DONATION_PRO_DOC',__('https://trial.ovationthemes.com/docs/ot-charity-foundation-pro-doc/','charity-foundation'));
@@ -471,7 +471,7 @@ add_action(  'wp_enqueue_scripts', 'charity_foundation_enqueue_comments_reply' )
 // Footer Text
 function charity_foundation_copyright_link() {
     $charity_foundation_footer_text = get_theme_mod('charity_foundation_footer_text', esc_html__('Charity Foundation WordPress Theme', 'charity-foundation'));
-    $charity_foundation_credit_link = esc_url('https://www.ovationthemes.com/products/free-charity-foundation-wordpress-theme');
+    $charity_foundation_credit_link = esc_url('https://www.ovationthemes.com/products/free-charity-foundation-WordPress-theme');
 
     echo '<a href="' . $charity_foundation_credit_link . '" target="_blank">' . esc_html($charity_foundation_footer_text) . '<span class="footer-copyright">' . esc_html__(' By Ovation Themes', 'charity-foundation') . '</span></a>';
 }

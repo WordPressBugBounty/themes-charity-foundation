@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Charity Foundation 6.1\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/charity-foundation\n"
+"Report-Msgid-Bugs-To: https://WordPress.org/support/theme/charity-foundation\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -21,7 +21,7 @@ msgstr ""
 
 #. Theme URI of the theme
 #: style.css
-msgid "https://www.ovationthemes.com/products/free-charity-foundation-wordpress-theme"
+msgid "https://www.ovationthemes.com/products/free-charity-foundation-WordPress-theme"
 msgstr ""
 
 #. Description of the theme
@@ -61,11 +61,11 @@ msgid "Primary Menu"
 msgstr ""
 
 #: functions.php:74
-msgid "https://wordpress.org/support/theme/charity-foundation"
+msgid "https://WordPress.org/support/theme/charity-foundation"
 msgstr ""
 
 #: functions.php:77
-msgid "https://wordpress.org/support/theme/charity-foundation/reviews/#new-post"
+msgid "https://WordPress.org/support/theme/charity-foundation/reviews/#new-post"
 msgstr ""
 
 #: functions.php:80
@@ -73,7 +73,7 @@ msgid "https://trial.ovationthemes.com/charity-foundation/"
 msgstr ""
 
 #: functions.php:83
-msgid "https://www.ovationthemes.com/products/charity-donation-wordpress-theme"
+msgid "https://www.ovationthemes.com/products/charity-donation-WordPress-theme"
 msgstr ""
 
 #: functions.php:86
